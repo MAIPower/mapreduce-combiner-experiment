@@ -1,0 +1,19 @@
+,,,TotalTime,TotalTime,ShuffleBytes,ShuffleBytes,ReduceInputRecords,ReduceInputRecords
+,,,mean,std,mean,std,mean,std
+Distribution,DataSize,UseCombiner,,,,,,
+Skewed,Large,False,25666.67,1154.7,123162495.0,0.0,10000000.0,0.0
+Skewed,Large,True,18000.0,0.0,148446.0,0.0,9970.0,0.0
+Skewed,Medium,False,14666.67,577.35,12307341.0,0.0,1000000.0,0.0
+Skewed,Medium,True,15666.67,2081.67,66516.0,0.0,4508.0,0.0
+Skewed,Medium(highly skew),False,14666.67,577.35,12063783.0,0.0,1000000.0,0.0
+Skewed,Medium(highly skew),True,14333.33,577.35,17434.0,0.0,1224.0,0.0
+Skewed,Small,False,14000.0,0.0,1227411.0,0.0,100000.0,0.0
+Skewed,Small,True,14000.0,0.0,12874.0,0.0,927.0,0.0
+Uniform,Large,False,29000.0,2645.75,148890443.0,0.0,10000000.0,0.0
+Uniform,Large,True,23000.0,0.0,148896.0,0.0,10000.0,0.0
+Uniform,Medium,False,15333.33,577.35,14777586.0,0.0,1000000.0,0.0
+Uniform,Medium,True,14333.33,577.35,73896.0,0.0,5000.0,0.0
+Uniform,Medium(highly skew),False,15000.0,1000.0,14778557.0,0.0,1000000.0,0.0
+Uniform,Medium(highly skew),True,14000.0,0.0,73896.0,0.0,5000.0,0.0
+Uniform,Small,False,15666.67,577.35,1389090.0,0.0,100000.0,0.0
+Uniform,Small,True,15333.33,1154.7,13896.0,0.0,1000.0,0.0

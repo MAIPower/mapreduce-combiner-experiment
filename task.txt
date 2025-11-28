@@ -1,0 +1,8 @@
+B. MapReduce Combiner机制分析
+1. 研究目的：探究MapReduce中Combiner对作业性能的影响。
+2. 研究内容：分析Combiner在MapReduce执行过程中的作用与效果。具体包括：Combiner是否能
+够有效减少Shuffle阶段的数据量？在不同的key分布（均匀分布与数据倾斜）下，其性能提升效果
+有何差异？是否所有场景都适合使用Combiner？
+3. 实验设计：选取合适的计算负载，在不同倾斜度的数据集上分别使用和不使用Combiner。通过记
+录Shuffle数据量、Reducer输入记录数以及作业执行时间等指标，分析Combiner对MapReduce作
+业性能的影响。

@@ -1,0 +1,46 @@
+============================================================
+Generating Test Datasets for Combiner Experiment
+============================================================
+
+[1] Small Dataset (1MB):
+Generated uniform data: data_small_uniform.txt
+Total words: 100000, Vocabulary size: 1000
+Generated skewed data: data_small_skewed.txt
+Total words: 100000, Vocabulary size: 1000
+Skew factor: 1.5
+Top 10 words account for: 78.09% of all words
+Top 10 words: [('word0', 39442), ('word1', 13651), ('word2', 7572), ('word3', 4926), ('word4', 3530)]...
+
+[2] Medium Dataset (10MB):
+Generated uniform data: data_medium_uniform.txt
+Total words: 1000000, Vocabulary size: 5000
+Generated skewed data: data_medium_skewed.txt
+Total words: 1000000, Vocabulary size: 5000
+Skew factor: 1.5
+Top 10 words account for: 77.27% of all words
+Top 10 words: [('word0', 386878), ('word1', 136972), ('word2', 75095), ('word3', 48263), ('word4', 34470)]...
+
+[3] Large Dataset (100MB):
+Generated uniform data: data_large_uniform.txt
+Total words: 10000000, Vocabulary size: 10000
+Generated skewed data: data_large_skewed.txt
+Total words: 10000000, Vocabulary size: 10000
+Skew factor: 1.5
+Top 10 words account for: 76.96% of all words
+Top 10 words: [('word0', 3858642), ('word1', 1363503), ('word2', 741694), ('word3', 482141), ('word4', 345978)]...
+
+[4] Highly Skewed Dataset (10MB):
+Generated skewed data: data_highly_skewed.txt
+Total words: 1000000, Vocabulary size: 5000
+Skew factor: 2.0
+Top 10 words account for: 94.25% of all words
+Top 10 words: [('word0', 607433), ('word1', 152214), ('word2', 67801), ('word3', 38464), ('word4', 24252)]...
+
+[5] Highly Uniform Dataset (10MB):
+Generated uniform data: data_highly_uniform.txt
+Total words: 1000000, Vocabulary size: 5000
+
+============================================================
+Data generation completed!
+Total datasets: 8 (4 uniform + 4 skewed)
+============================================================

@@ -1,0 +1,9 @@
+Dataset,TimeWithout(ms),TimeWith(ms),TimeImprovement(%),ShuffleReduction(%),ReduceInputReduction(%),AvgCombinerReductionRate(%)
+data_highly_skewed,14666.67,14333.33,2.27,99.86,99.88,99.88
+data_highly_uniform,15000.0,14000.0,6.67,99.5,99.5,99.5
+data_large_skewed,25666.67,18000.0,29.87,99.88,99.9,99.58
+data_large_uniform,29000.0,23000.0,20.69,99.9,99.9,99.5
+data_medium_skewed,14666.67,15666.67,-6.82,99.46,99.55,99.55
+data_medium_uniform,15333.33,14333.33,6.52,99.5,99.5,99.5
+data_small_skewed,14000.0,14000.0,0.0,98.95,99.07,99.07
+data_small_uniform,15666.67,15333.33,2.13,99.0,99.0,99.0
